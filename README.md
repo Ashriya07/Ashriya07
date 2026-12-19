@@ -33,13 +33,13 @@
 ### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,js,bash" />
+  <img src="https://skillicons.dev/icons?i=java,python" />
 </p>
 
 ### 🌐 Web Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap" />
 </p>
 
 ### ☁️ Cloud & DevOps
@@ -51,7 +51,7 @@
 ### 🗄️ Database & Storage
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
 </p>
 
 ### 🔧 Tools & Platforms
